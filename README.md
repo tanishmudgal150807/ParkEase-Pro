@@ -63,6 +63,18 @@ python main.py
 
 The application uses SQLite for storing parking-related information. The database is created locally when the application initializes, if it does not already exist.
 
+## Application Screenshots
+
+### 1. Dashboard
+![ParkEase Pro Dashboard](screenshots/dashboardparkease.png)
+
+### 2. Vehicle Registration and Slot Booking
+![ParkEase Pro Booking](screenshots/booking.png)
+
+### 3. Parking Pass and Payment
+![ParkEase Pro Parking Pass](screenshots/parking-pass.png)
+
+
 ## Author
 
 **Tanish Mudgal**
